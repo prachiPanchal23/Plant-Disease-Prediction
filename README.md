@@ -88,30 +88,9 @@ python predict.py --image path/to/leaf/image.jpg
 - Example: Corn Common Rust
 - etc.
 
-## 📸 Sample Results
-
-[Add screenshots or sample predictions here]
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 👥 Authors
 
 - Prachi Panchal - [@prachiPanchal23](https://github.com/prachiPanchal23)
 
-## 🙏 Acknowledgments
 
-- Dataset source: [Add dataset source]
-- Inspiration and references
-- Any other acknowledgments
-
-## 📧 Contact
-
-For questions or feedback, please reach out:
-
-- GitHub: [@prachiPanchal23](https://github.com/prachiPanchal23)
